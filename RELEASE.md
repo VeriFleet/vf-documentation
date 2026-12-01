@@ -3,6 +3,25 @@
 > Liegt bewusst im Repo-Root (nicht unter `docs/`), da `docs/` das MkDocs-Quellverzeichnis
 > der veröffentlichten Kunden-Dokumentation ist. Neueste Einträge oben.
 
+### 2026-11-25 · docs — Nachkontrolle: Hilfe für die neue Ansicht (de + en), Werkzeuge ohne echte Namen
+
+- **Branch:** `docs/5-nachkontrolle`. Gehört zu #5 (VeriFleet-Release v2026.11.24).
+- **Text:** `FollowUpCheck` neu geschrieben, Aussage für Aussage gegen Oberfläche und Code geprüft: Kopfbereich, Grund der
+  Nachkontrolle, geprüfte Stellen und Bildmuster, Registerkarten „Prüfergebnis“ (Gesamtwert, Abnahmeschwelle, Kriterien mit
+  Rollen K.-o./gewichtet/Hinweis) und „Zusätzliche Daten / Klassen“, Entscheidung (Führerscheinnummer in drei Fällen,
+  Mail-Vorlage, Nachricht an den Fahrer, interne Notiz, Folgen von Annehmen/Ablehnen), schreibgeschützte Ansicht entschiedener
+  Kontrollen. Vorher beschrieb die Seite den alten Dialog („Kontrolle freigeben/abbrechen“, Pflichtbegründung mit 10 Zeichen,
+  „erste/zweite Aufnahme“). Der Hinweis zu doppelten Nachkontrollen war zu weit gefasst: Fälle wegen Echtheit oder
+  Sicherheitsmerkmal schließt das System nicht. `FollowUpCheckList`: Spalte „Grund“, „geringes Risiko“ und der Schalter
+  „Geringes Risiko zuerst“; erfundene Beispieltabelle entfernt.
+- **Bilder:** neu `nachkontrolle-dialog`, `-bildmuster`, `-pruefergebnis`, `-daten-klassen`, `-entscheidung`,
+  `-fs-abweichend`, `-fs-erste-kontrolle`; `nachkontrolle-queue` neu aufgenommen; jeweils `*.en.png`. Aufgenommen lokal mit den
+  Musterfällen „Erika Mustermann“ (amtliches Muster) und dem Konto „Test Admin“.
+- **Werkzeuge:** `tools/screenshots/shoot-nachkontrolle.mjs` neu. `shoot.mjs` meldet sich über das Login-Formular an (Tokens
+  aus `POST /api/auth` nimmt die Oberfläche nicht an) und hat keine Zugangsdaten mehr als Vorgabe. Der Name des Seed-Admins
+  steht nirgends mehr; `tools/README.md` beschreibt, wie er vor Aufnahmen umbenannt wird. `demo-tenants.sql` und
+  `gen_drivers.py` beziehen sich auf `test.admin@example.test`. Neu: `tools/demo-data/nachkontrolle-setup.sql`.
+
 ### 2026-11-03 · docs — `images/verifyfleethub.jpg` gelöscht
 
 - **Branch:** `dev`. Gehört zu VeriFleet #180. Unreferenziertes Fleet-Hub-Mockup mit alter Oberfläche.

@@ -5,7 +5,7 @@ import random, uuid, datetime
 
 random.seed(20260714)
 COMPANY = "37dddb08-e4da-417a-b59c-a7f816761625"  # TEST GmbH
-SALT_SRC = "contact@pjacobs.eu"  # PasswordSalt wird von diesem User kopiert
+SALT_SRC = "test.admin@example.test"  # PasswordSalt wird vom umbenannten Seed-Admin kopiert
 
 vornamen = ["Anna","Bernd","Clara","David","Elena","Frank","Greta","Hans","Ida","Jonas",
             "Karin","Lars","Mara","Nils","Olga","Paul","Rosa","Sven","Tina","Udo"]
