@@ -3,6 +3,18 @@
 > Liegt bewusst im Repo-Root (nicht unter `docs/`), da `docs/` das MkDocs-Quellverzeichnis
 > der veröffentlichten Kunden-Dokumentation ist. Neueste Einträge oben.
 
+### 2026-12-01 · infra — Hilfe-Deploy nur noch über `server-access` mit Freigabe-Knopf (#6)
+
+- **Branch:** `chore/6-docs-deploy-via-server-access`. `deploy-docs.yml` wird zu `build-docs.yml`: baut und pusht nur
+  `verifleet-docs:<sha>`, kein Deploy-Job, kein floatender `:main`-Tag mehr. Neu `deploy/prod-deploy-docs.sh` (Tag setzen,
+  nur `docs` neu starten, `/_health`, automatisch zurück bei Rot); `deploy/deploy-docs.sh` (Forced Command) entfernt.
+  Vorlage für die Anfrage in `deploy/README.md`.
+- **Befund Prod (Lese-Anfrage 2026-12-01):** Der Forced-Command-Deploy war auf dem Server nie eingerichtet (kein
+  `/root/deploy-docs.sh`, kein Schlüssel in `authorized_keys`); `docs` läuft seit 30.09. auf `d03cdc5`, gepinnt über
+  `DOCS_IMAGE_TAG`.
+- **Danach:** eigene Anfrage `kind: admin` an `server-access`: Secrets `DOCS_DEPLOY_*` und Variable `ENABLE_DOCS_DEPLOY`
+  in GitHub löschen.
+
 ### 2026-11-25 · docs — Nachkontrolle: Hilfe für die neue Ansicht (de + en), Werkzeuge ohne echte Namen
 
 - **Branch:** `docs/5-nachkontrolle`. Gehört zu #5 (VeriFleet-Release v2026.11.24).
