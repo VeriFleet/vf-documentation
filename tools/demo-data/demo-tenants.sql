@@ -1,8 +1,8 @@
 -- Demo-Seed (nur lokal): zwei weitere Mandanten mit eigener Doku-Variante,
 -- um die mandantenabhängige Auslieferung unter /hilfe zu demonstrieren.
--- Passwort der Demo-Admins = das des Seed-Users (Hash/Salt werden kopiert): dds2023!
+-- Passwort der Demo-Admins = das des Seed-Admins (Hash/Salt werden kopiert), siehe tools/README.md.
 
-SET @philip := (SELECT Id FROM Users WHERE EmailAddress='contact@pjacobs.eu' LIMIT 1);
+SET @seed_admin := (SELECT Id FROM Users WHERE EmailAddress='test.admin@example.test' LIMIT 1);
 
 -- ---------- FleetHub Demo ----------
 SET @fh_brand := '11111111-1111-1111-1111-111111111111';
@@ -24,7 +24,7 @@ INSERT INTO Users (Id, EmailAddress, IsActive, FirstName, LastName, LicenseNumbe
     CreationDateTime, UserRoles, CompanyId, SecurityTagUsageCount, PasswordResetRequired, HasForeignLicense, CustomRoleIds)
 SELECT '1111bbbb-1111-1111-1111-111111111111', 'admin@fleethub-demo.de', 1, 'Frieda', 'Fleethub', 'FH1234567',
     HashedPassword, PasswordSalt, NOW(), '["GeneralAdmin"]', @fh_comp, 0, 0, 0, '[]'
-FROM Users WHERE Id=@philip;
+FROM Users WHERE Id=@seed_admin;
 
 -- ---------- BAMAKA Demo ----------
 SET @bm_brand := '22222222-2222-2222-2222-222222222222';
@@ -46,4 +46,4 @@ INSERT INTO Users (Id, EmailAddress, IsActive, FirstName, LastName, LicenseNumbe
     CreationDateTime, UserRoles, CompanyId, SecurityTagUsageCount, PasswordResetRequired, HasForeignLicense, CustomRoleIds)
 SELECT '2222bbbb-2222-2222-2222-222222222222', 'admin@bamaka-demo.de', 1, 'Bruno', 'Bamaka', 'BM1234567',
     HashedPassword, PasswordSalt, NOW(), '["GeneralAdmin"]', @bm_comp, 0, 0, 0, '[]'
-FROM Users WHERE Id=@philip;
+FROM Users WHERE Id=@seed_admin;
