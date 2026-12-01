@@ -16,6 +16,11 @@
   „Test Admin“.
 - **Werkzeuge:** `tools/screenshots/shoot-company-platform.mjs` neu, Ablauf in `tools/README.md` (Abschnitt 6).
 
+### 2026-12-01 · deploy — Prod-Hilfe auf `0610cdf` über server-access (#6)
+
+- Anfrage `vf-prod-docs-2026-12-01` mit Jörgs Knopf, ausgeführt 21:30 Berlin mit `deploy/prod-deploy-docs.sh`: `docs` von `d03cdc5` auf
+  `0610cdf`, `/_health` ok, nur der `docs`-Container neu gestartet. Rollback: dasselbe Skript mit `DOCS_SHA=d03cdc5c34074b8531bb48bbd6af0022d93c6ed8`.
+
 ### 2026-12-01 · infra — Hilfe-Deploy nur noch über `server-access` mit Freigabe-Knopf (#6)
 
 - **Branch:** `chore/6-docs-deploy-via-server-access`. `deploy-docs.yml` wird zu `build-docs.yml`: baut und pusht nur
