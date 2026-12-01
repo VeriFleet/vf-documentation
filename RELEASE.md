@@ -3,6 +3,19 @@
 > Liegt bewusst im Repo-Root (nicht unter `docs/`), da `docs/` das MkDocs-Quellverzeichnis
 > der veröffentlichten Kunden-Dokumentation ist. Neueste Einträge oben.
 
+### 2026-12-01 · docs — Firma bearbeiten: Prüfkriterien statt Score-Schwellen (de + en)
+
+- **Branch:** `docs/5-pruefkriterien`. Schließt #5 (Teil 1: PR #7, Nachkontrolle).
+- **Text:** `company-edit-platform`, Abschnitt „Automatische Prüfung“ ersetzt durch „Prüfkriterien der Führerscheinkontrolle“,
+  gegen Oberfläche und Code (`Company/Edit.razor`, `CheckDecision`, `AcceptancePreview`) geprüft: Abnahmeschwelle, gewichtete
+  Kriterien (Bildmuster, Bildqualität, Texterkennung), Mindestwert je Bildmuster, K.-o.-Kriterien, Vorschau, Speichern.
+  Entfallen: „Automatisch abnehmen ab Gesamtwert“, „Zur Ablehnung vorschlagen unter“, sechs Kriterien mit „Berücksichtigen“,
+  „Abgelaufener Führerschein setzt den Gesamtwert auf 0“. Die oberste Firma hat jetzt einen Reiter „Plattform“ mit nur den
+  Prüfkriterien; `company-edit`, `company-carano-connection` und `company-driver-data` sagten noch, sie habe keinen.
+- **Bilder:** `company-edit-platform` neu, `company-edit-criteria` neu (je `*.en.png`), lokal mit „TEST GmbH“ und dem Konto
+  „Test Admin“.
+- **Werkzeuge:** `tools/screenshots/shoot-company-platform.mjs` neu, Ablauf in `tools/README.md` (Abschnitt 6).
+
 ### 2026-12-01 · infra — Hilfe-Deploy nur noch über `server-access` mit Freigabe-Knopf (#6)
 
 - **Branch:** `chore/6-docs-deploy-via-server-access`. `deploy-docs.yml` wird zu `build-docs.yml`: baut und pusht nur

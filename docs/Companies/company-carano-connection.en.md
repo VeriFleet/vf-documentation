@@ -34,7 +34,8 @@ import function described below.
     3. import the desired companies below the tenant
 
     The tenant is your customer's top company, i.e. the company directly below the system's top company. The system's top
-    company itself has no parent company and therefore no "Platform" tab; no credentials can be entered there.
+    company itself has no parent company; its "Platform" tab only contains the check criteria, no credentials can be
+    entered there.
 
 ## Entering the Carano tenant credentials
 

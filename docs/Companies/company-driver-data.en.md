@@ -14,7 +14,7 @@ This section used to be called **"Carano connection"**.
 
 ## Opening the section
 
-1. Select the company — usually the **tenant**, i.e. your customer's top company, directly below the system's top company. The system's top company has no parent company and therefore no "Platform" tab.
+1. Select the company — usually the **tenant**, i.e. your customer's top company, directly below the system's top company. The system's top company has no parent company; its "Platform" tab only contains the check criteria, no data source.
 2. Click **"Company"** in the menu.
 3. Open the **"Platform"** tab and its **"Where the driver data comes from"** section.
 
