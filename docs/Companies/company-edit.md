@@ -11,7 +11,7 @@ Hier verwalten Sie die ausgewählte Firma. Die Seite ist nach Aufgaben in **Reit
 | [Fahrer & Kontrollen](company-edit-drivers.md) | Kontroll-Rhythmus, Erinnerungen, Ablauf-Warnungen, Eskalationsliste | alle mit Zugriff auf die Firma; die Abschnitte nach dem Kontroll-Rhythmus nur mit dem Recht `ManageCompany` und nur bei Tochterfirmen |
 | [Kommunikation](company-edit-communication.md) | Absender der Mails, Mail-Texte, Angaben in den Mails, Aufbewahrung | Tochterfirmen, sobald ein Abschnitt sichtbar ist |
 | [Erscheinungsbild](company-edit-appearance.md) | Logo, Farben, Mail-Aussehen | Tochterfirmen, Recht `AlterCorporateIdentity` |
-| [Plattform](company-edit-platform.md) | Abrechnung, Datenquelle, automatische Prüfung, Technik | Tochterfirmen, sobald ein Abschnitt sichtbar ist; Kennzeichnung „nur Admins“ |
+| [Plattform](company-edit-platform.md) | Abrechnung, Datenquelle, Prüfkriterien, Technik | Tochterfirmen, sobald ein Abschnitt sichtbar ist; oberste Firma nur mit den Prüfkriterien; Kennzeichnung „nur Admins“ |
 
 Die Reiter „Kommunikation“, „Erscheinungsbild“ und „Plattform“ gibt es nur bei **Tochterfirmen**; „Kommunikation“
 zusätzlich erst, nachdem die Firma angelegt ist.

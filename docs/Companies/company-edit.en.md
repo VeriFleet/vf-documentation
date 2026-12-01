@@ -10,7 +10,7 @@ Manage the selected company here. The page is organised by task into **tabs**; t
 | [Drivers & checks](company-edit-drivers.md) | Check interval, reminders, expiry warnings, escalation list | everyone with access to the company; the sections after the check interval only with the `ManageCompany` permission and only for subsidiaries |
 | [Communication](company-edit-communication.md) | Mail sender, mail texts, details in the emails, retention | subsidiaries, as soon as one section is visible |
 | [Appearance](company-edit-appearance.md) | Logo, colours, look of the emails | subsidiaries, `AlterCorporateIdentity` permission |
-| [Platform](company-edit-platform.md) | Billing, data source, automatic review, technical settings | subsidiaries, as soon as one section is visible; marked "admins only" |
+| [Platform](company-edit-platform.md) | Billing, data source, check criteria, technical settings | subsidiaries, as soon as one section is visible; top company with the check criteria only; marked "admins only" |
 
 The tabs "Communication", "Appearance" and "Platform" exist for **subsidiaries** only; "Communication" additionally only
 once the company has been created.

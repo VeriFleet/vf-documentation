@@ -128,3 +128,15 @@ sips --resampleWidth 1700 ../../docs/Checks/images/nachkontrolle-*.png
 ```
 
 Das Skript wählt Vorlagen und schreibt eine Nachricht an den Fahrer, entscheidet aber nie.
+
+### 6. Firma bearbeiten › Plattform (Prüfkriterien)
+
+Braucht die Musterfälle aus Abschnitt 5, damit die Vorschau Kontrollen zum Nachrechnen hat. Das Skript wechselt zur
+Tochterfirma „TEST GmbH“, nimmt den Reiter auf, stellt Abnahmeschwelle und Kriterien auf „Eigener Wert“ und berechnet die
+Vorschau. Gespeichert wird nichts.
+
+```bash
+cd screenshots
+EMAIL=test.admin@example.test PW='<Passwort>' node shoot-company-platform.mjs
+sips --resampleWidth 1296 ../../docs/Companies/images/company-edit-platform*.png ../../docs/Companies/images/company-edit-criteria*.png
+```

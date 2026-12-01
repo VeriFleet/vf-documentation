@@ -1,14 +1,15 @@
 # Tab "Platform"
 
-Billing, data source and technical settings. The tab is marked **"admins only"**.
+Billing, data source, check criteria and technical settings. The tab is marked **"admins only"**.
 
 !!! note "Who sees which section?"
-    The tab exists for subsidiaries only, as soon as you may see a section.
+    For subsidiaries the tab exists as soon as you may see a section. For the top company it only contains the check
+    criteria, so a default for all companies below can be set there.
     **Billing**: `AlterCompanyBilling` permission · **Where the driver data comes from**: `CaranoImport` (role "Carano
-    import authorized") · **Automatic review**: `ManageScoreThresholds` · **Technical settings**:
+    import authorized") · **Check criteria for the driving licence check**: `ManageScoreThresholds` · **Technical settings**:
     `AlterCorporateIdentity`. The administrator has all permissions and grants further ones through custom roles.
 
-![Tab "Platform": billing, where the driver data comes from, automatic review](images/company-edit-platform.en.png){ border-effect="line" thumbnail="true" width="500" }
+![Tab "Platform" of a subsidiary: billing, where the driver data comes from, check criteria for the driving licence check](images/company-edit-platform.en.png){ border-effect="line" thumbnail="true" width="500" }
 
 ## Billing
 
@@ -26,20 +27,47 @@ Data source of the drivers (As parent company, Manual, Carano, REST interface), 
 **Switching the data source** and the **API keys** take effect immediately; the **Carano credentials** and the settings for **departed drivers** apply only after
 "Save" at the top right, even though the whole section carries the "takes effect immediately" mark. In detail: [Driver data & interface](company-driver-data.md).
 
-## Automatic review of the licence check
+## Check criteria for the driving licence check
 
-Applies to the licence check only. **Nothing is ever rejected automatically.** Every setting offers **Inherit** /
-**Own value** (the weighting **Own weighting**).
+Defines which driving licence checks are accepted automatically. Applies to the driving licence check only.
+**Nothing is rejected automatically:** whatever misses the acceptance threshold goes to
+[manual review](../Checks/FollowUpCheck.md), where a person decides.
+
+The acceptance threshold and the weighted criteria each offer **Inherit** and **Own value** (for the criteria
+**Own setting**). "↳ Inherited from …" shows the effective value and the company it comes from. For the top company the
+alternative is called **System default**; a yellow notice there says how many companies below it the setting applies to,
+as long as they do not set their own value.
+
+![Check criteria with own acceptance threshold, own weighting and a calculated preview](images/company-edit-criteria.en.png){ border-effect="line" thumbnail="true" width="500" }
 
 | Setting | What it does |
 |---|---|
-| **Approve automatically from score** | Checks with at least this score are approved without a follow-up check if no exclusion reason applies (e.g. expired, name mismatch). At 0 %, every check without an exclusion reason is approved. Without a value anywhere in the chain nothing is approved automatically. |
-| **Suggest rejection below** | Below it, the follow-up check recommends rejection; a human always decides. Without a value the page's recommendation applies. |
-| **Weighting of the check criteria** | The score is made up of these criteria: document authenticity, capture authenticity, portrait match, machine-readable zone, image quality, text recognition. Per criterion **Take into account** and **Weight**; "Effective share" shows the share of the sum (the weights do not have to add up to 100). At least one criterion must be taken into account **and have a weight above 0**, otherwise a warning appears. |
-| **An expired licence sets the score to 0** | **Yes / No** choice within the weighting. Independently of it, an expired licence is never approved automatically. |
+| **Acceptance threshold** | If the overall score of a check reaches this threshold and no knock-out criterion is triggered, it is accepted automatically. Below it, the check goes to manual review. 85 % is recommended. If no threshold is set anywhere in the chain, the AI security check decides: every image pattern the AI does not confirm then leads to manual review. At 0 % every check is accepted unless a knock-out criterion is triggered or an image pattern falls below the minimum; the page warns about this. |
+| **Weighted criteria** | The overall score is made up of **Image patterns**, **Image quality** and **Text recognition**. Each criterion has a **Weight**; "Effective share" shows its share of the sum, the weights do not have to add up to 100. A criterion with weight 0 "does not count" and is shown in manual review as a hint only. At least one criterion needs a weight above 0, otherwise there is no overall score and every check goes to manual review. Default: image patterns 100, image quality 0, text recognition 0. Many flawless checks have an image quality finding; a weight above 0 clearly increases the number of manual reviews. |
+| **Minimum per image pattern** | Part of the own setting. A single image pattern that the AI does not confirm still counts as fine if it reaches this value and the image quality is good. With poor image quality or without a measured value the minimum does not help. Only applies with an acceptance threshold set. Default: 78 %. |
+| **Reset to default** | Resets the weights and the minimum to the default. |
 
-The value for approval must be above the rejection suggestion. If you choose "Own value", a value must be entered, otherwise
-saving is not possible.
+**Knock-out criteria** are not configurable. They always lead to manual review, however high the overall score:
+wrong document, back side not recognised, expired or exchange deadline passed, last name differs, licence number differs,
+authenticity of the capture not confirmed, photo not embedded, other security feature not confirmed.
+
+### Preview
+
+**Calculate preview** recalculates the checks of the last 30 days of this company and its subsidiaries with the values
+set, even if they are not saved yet. Nothing is changed. The result shows:
+
+- how many checks were evaluated and how many of them were in manual review so far,
+- how many manual reviews would no longer be needed, including those a reviewer rejected. These checks would be
+  accepted automatically with the new values.
+- how many checks accepted automatically so far would newly go to manual review.
+
+If either of the last two numbers is above 0, the result is shown in yellow.
+
+### Saving
+
+After "Save", the values apply to all checks processed from then on. Checks already processed keep the values they were
+checked with. If you choose "Own value" for the acceptance threshold, a value must be entered, otherwise saving is not
+possible.
 
 ## Technical settings
 

@@ -14,7 +14,7 @@ Der Abschnitt hieß bisher **„Carano-Anbindung“**.
 
 ## Abschnitt öffnen
 
-1. Wählen Sie die Firma aus — in der Regel den **Mandanten**, also die oberste Firma Ihres Kunden, direkt unter der obersten Firma des Systems. Diese oberste Firma des Systems hat keine Mutterfirma und deshalb keinen Reiter „Plattform“.
+1. Wählen Sie die Firma aus — in der Regel den **Mandanten**, also die oberste Firma Ihres Kunden, direkt unter der obersten Firma des Systems. Diese oberste Firma des Systems hat keine Mutterfirma; ihr Reiter „Plattform“ enthält nur die Prüfkriterien, keine Datenquelle.
 2. Klicken Sie im Menü auf **„Firma“**.
 3. Öffnen Sie den Reiter **„Plattform“** und dort den Abschnitt **„Woher die Fahrerdaten kommen“**.
 

@@ -36,8 +36,8 @@ Aufruf der Importfunktion, die weiter unten beschrieben wird.
     3. Unterhalb des Mandanten die gewünschten Firmen importieren
 
     Der Mandant ist die oberste Firma Ihres Kunden, also die Firma direkt unter der obersten Firma des Systems. Die oberste
-    Firma des Systems selbst hat keine Mutterfirma und damit keinen Reiter „Plattform“; dort lassen sich keine
-    Zugangsdaten eintragen.
+    Firma des Systems selbst hat keine Mutterfirma; ihr Reiter „Plattform“ enthält nur die Prüfkriterien, dort lassen
+    sich keine Zugangsdaten eintragen.
 
 ## Zugangsdaten des Carano-Mandanten eintragen
 
