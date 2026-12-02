@@ -16,6 +16,11 @@
   „Test Admin“.
 - **Werkzeuge:** `tools/screenshots/shoot-company-platform.mjs` neu, Ablauf in `tools/README.md` (Abschnitt 6).
 
+### 2026-12-02 · security — Alte Deploy-Secrets geprüft: im Repo nichts zu löschen (#6)
+
+- Freigabe Jörg (Slack #verifleet, 09:16). Repo und Environment `github-pages` haben 0 Secrets und 0 Variablen, `DOCS_DEPLOY_*`
+  und `ENABLE_DOCS_DEPLOY` existieren dort nicht (der alte Deploy-Job lief nie, zuletzt `skipped` am 30.09.). Org-Ebene ohne Org-Admin nicht einsehbar.
+
 ### 2026-12-01 · deploy — Prod-Hilfe auf `0610cdf` über server-access (#6)
 
 - Anfrage `vf-prod-docs-2026-12-01` mit Jörgs Knopf, ausgeführt 21:30 Berlin mit `deploy/prod-deploy-docs.sh`: `docs` von `d03cdc5` auf
