@@ -27,7 +27,8 @@ Diese Anleitung beschreibt, wie bestehende Benutzer im System bearbeitet und ver
 | **Individuelles FS-Kontroll-Intervall** | Weicht das Kontroll-Intervall dieses Fahrers vom Firmen-Standard ab, hier aktivieren und in Tagen setzen. Das Unterweisungs-Intervall (UVV) liegt fest bei einem Jahr. |
 | **Geburtsdatum** | Für Dokumentations- oder Prüfzwecke. |
 | **Abteilung / Personalnummer** | Optionale Zusatzdaten. |
-| **UVV-Kurs** | Der Kurs, der für die UVV-Unterweisung des Fahrers gilt. |
+| **UVV-Kurs** | Die Variante der Grundunterweisung: Standardkurs PKW oder Standardkurs PKW inkl. Elektro. Ein Wechsel führt die laufende Buchung mit der neuen Variante fort, es kommt keine neue Aufforderung. |
+| **Gebuchte Leistungen** | Haken für die Führerscheinkontrolle (FSK) und je UVV-Kurs (Grundunterweisung, Sonderkurs LKW, Ladungssicherung, soweit für die Firma freigeschaltet). Ein UVV-Kurs läuft 12 Monate ab dem Buchungsmonat und verlängert sich jeweils um 12 Monate. Abwählen geht erst im letzten Monat der Laufzeit; der Monat wird noch berechnet, und im selben Monat lässt sich die Abwahl durch erneutes Setzen zurücknehmen. Ein gesperrter Haken ist ausgegraut, der Tooltip zeigt „gebucht bis …, abwählbar ab …“. Der FSK-Haken ist jederzeit änderbar; ohne ihn bekommt der Fahrer keine Kontrollaufforderung. |
 | **Sicherheitssiegel** | 14-stellige Kennung eines NFC-Siegels — siehe [NFC-Siegel](user-nfc-tags.md). |
 | **Ausländischer Führerschein** | Aktivieren, wenn das Dokument nicht aus Deutschland stammt — die Format-Validierung der Führerscheinnummer wird dann übersprungen. |
 | **Rollen** | Mehrfachauswahl möglich (z. B. `Fahrer`, `Fuhrparkleiter`, `Carano-Import berechtigt`, `Zur Nachkontrolle berechtigt`, `Sub-Firmen erstellen (API)`). |

@@ -28,7 +28,8 @@ This guide describes how to edit and manage existing users.
 | **Individual licence-check interval** | If this driver's check interval differs from the company default, enable and set it in days. The instruction (UVV) interval is fixed at one year. |
 | **Date of birth** | For documentation and verification purposes. |
 | **Department / employee ID** | Optional extra data. |
-| **APR course** | The course that applies to the driver's APR instruction. |
+| **APR course** | The variant of the basic instruction: standard course car, or standard course car incl. electric. Switching continues the running booking with the new variant; no new request is sent. |
+| **Booked services** | Ticks for the licence check and for each APR course (basic instruction, special truck course, load securing, as far as enabled for the company). An APR course runs for 12 months from the month it was booked and renews by 12 months each time. It can only be removed in the last month of the term; that month is still charged, and setting the tick again in the same month takes the removal back. A locked tick is greyed out; its tooltip shows "booked until …, can be removed from …". The licence check tick can be changed at any time; without it the driver gets no check requests. |
 | **Security seal** | 14-character identifier of an NFC seal — see [NFC seals](user-nfc-tags.md). |
 | **Foreign driving licence** | Enable if the document is not German — the licence-number format validation is then skipped. |
 | **Roles** | Multiple selection possible (e.g. `driver`, `fleet manager`, `Carano import`, `follow-up check`, plus custom roles). |
