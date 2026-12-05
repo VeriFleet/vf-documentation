@@ -3,6 +3,8 @@
 > Liegt bewusst im Repo-Root (nicht unter `docs/`), da `docs/` das MkDocs-Quellverzeichnis
 > der veröffentlichten Kunden-Dokumentation ist. Neueste Einträge oben.
 
+2026-12-05 · docs · `feat/223-course-ticks` · Kurs- und FSK-Haken je Fahrer, 12 Monate Laufzeit, UVV-Kurse je Firma (VeriFleet/verifleet#223 E4; de + en).
+
 ### 2026-12-01 · docs — Firma bearbeiten: Prüfkriterien statt Score-Schwellen (de + en)
 
 - **Branch:** `docs/5-pruefkriterien`. Schließt #5 (Teil 1: PR #7, Nachkontrolle).

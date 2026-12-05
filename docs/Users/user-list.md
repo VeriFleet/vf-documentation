@@ -11,7 +11,10 @@ Die Tabelle zeigt alle registrierten Benutzer samt relevanter Informationen:
 
 | Spalte | Beschreibung |
 |--------|--------------|
-| **FSK**, **UVV**, **FQN** | Status der Führerscheinkontrolle, der UVV-Unterweisung und der FQN-Kontrolle (✓ Erledigt / ⏱ Ausstehend / ❗ Nachprüfung); die Spalten gibt es, wenn der Dienst gebucht ist |
+| ☐ | Auswahl für Sammeländerungen, siehe unten |
+| **FSK** | Haken „FSK gebucht“ und Status der Führerscheinkontrolle |
+| **UVV Grundunterweisung**, **Sonderkurs LKW**, **Ladungssicherung** | Je UVV-Kurs der Buchungshaken und der Status der Unterweisung (✓ Erledigt / ⏱ Ausstehend / ❗ Nachprüfung). Lkw und Ladungssicherung erscheinen nur, wenn sie für die Firma freigeschaltet sind. |
+| **FQN** | Status der FQN-Kontrolle |
 | **Nachname / Vorname** | Name des Benutzers |
 | **E-Mail** | Kontaktadresse |
 | **Führerscheinnummer** | Nummer des hinterlegten Führerscheins |
@@ -19,6 +22,12 @@ Die Tabelle zeigt alle registrierten Benutzer samt relevanter Informationen:
 | **Letzte FSK-Kontrolle**, **Letzte UVV-Unterweisung**, **Letzte FQN-Kontrolle** | Datum der letzten erfolgreich durchgeführten Kontrolle bzw. Unterweisung |
 
 ## Funktionen im Überblick
+
+### Kurse und FSK buchen
+
+Ein Klick auf einen Haken bucht den Kurs bzw. wählt ihn ab, nach einer Bestätigung. Ein UVV-Kurs läuft 12 Monate ab dem Buchungsmonat, ist kostenpflichtig und verlängert sich, bis er im letzten Monat der Laufzeit abgewählt wird. Vorher ist der Haken ausgegraut; der Tooltip zeigt „gebucht bis …, abwählbar ab …“. Die erste Aufforderung kommt innerhalb einer Stunde.
+
+Für viele Fahrer auf einmal: Fahrer links auswählen, über der Tabelle den Kurs (oder FSK) wählen und **Haken setzen** oder **Haken entfernen** klicken. Gesperrte oder nicht freigeschaltete Buchungen bleiben unverändert; die Meldung danach nennt, wie viele geändert wurden und wie viele nicht.
 
 ### Benutzer hinzufügen
 
