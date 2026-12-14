@@ -7,6 +7,7 @@
 
 - **Branch:** `docs/258-help-edition`. Gehört zu VeriFleet/verifleet#258 (Auswahl der Doku-Variante im Firmen-Editor).
 - **Text:** `company-edit-platform`, Abschnitt „Technische Einstellungen“: neues Feld in der Aufzählung und als Tabellenzeile.
+  Der Bereich ist nicht mehr zugeklappt, sondern steht immer offen; `company-theming` nennt das Feld in der Übersicht.
 - **Bilder:** keine neuen; der Abschnitt hat kein eigenes Bild.
 
 ### 2026-12-01 · docs — Firma bearbeiten: Prüfkriterien statt Score-Schwellen (de + en)

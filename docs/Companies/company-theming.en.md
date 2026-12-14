@@ -7,7 +7,7 @@ settings are spread over three tabs of **Edit a company**:
 |---|---|
 | Logo and colors of the interface and the emails | [Appearance](company-edit-appearance.md) |
 | Product name, support address, imprint, privacy in the emails; email texts | [Communication](company-edit-communication.md) |
-| Software addresses, email variant, own CSS | [Platform › Technical settings](company-edit-platform.md) |
+| Software addresses, email variant, help edition, own CSS | [Platform › Technical settings](company-edit-platform.md) |
 
 ## Inheritance across the company hierarchy
 

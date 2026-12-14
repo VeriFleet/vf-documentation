@@ -71,7 +71,7 @@ possible.
 
 ## Technical settings
 
-The area is collapsed.
+The area is always open at the end of the tab.
 
 - **Email technical settings:** driver software URL, admin software URL, sender address for the VeriFleet mailbox,
   splash link, e-mail adaptations and help edition. Editable when **"Set own details"** is chosen under

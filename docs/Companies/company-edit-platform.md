@@ -73,7 +73,7 @@ Wert eingetragen sein, sonst lässt sich nicht speichern.
 
 ## Technische Einstellungen
 
-Der Bereich ist zugeklappt.
+Der Bereich steht immer offen am Ende des Reiters.
 
 - **Technik der Mails:** Fahrersoftware-URL, Adminsoftware-URL, Absenderadresse beim VeriFleet-Postfach, Splash-Link,
   E-Mail Adaptionen und Fassung der Hilfe. Änderbar, wenn unter [Kommunikation › Angaben in den Mails](company-edit-communication.md)
