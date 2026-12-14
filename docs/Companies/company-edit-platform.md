@@ -75,8 +75,8 @@ Wert eingetragen sein, sonst lässt sich nicht speichern.
 
 Der Bereich ist zugeklappt.
 
-- **Technik der Mails:** Fahrersoftware-URL, Adminsoftware-URL, Absenderadresse beim VeriFleet-Postfach, Splash-Link und
-  E-Mail Adaptionen. Änderbar, wenn unter [Kommunikation › Angaben in den Mails](company-edit-communication.md)
+- **Technik der Mails:** Fahrersoftware-URL, Adminsoftware-URL, Absenderadresse beim VeriFleet-Postfach, Splash-Link,
+  E-Mail Adaptionen und Fassung der Hilfe. Änderbar, wenn unter [Kommunikation › Angaben in den Mails](company-edit-communication.md)
   **„Eigene Angaben festlegen“** gewählt ist; sonst gelten die Werte der Mutterfirma.
 
     | Feld | Was es bewirkt |
@@ -86,6 +86,7 @@ Der Bereich ist zugeklappt.
     | **Absenderadresse beim VeriFleet-Postfach (optional)** | Gilt nur, wenn die Mails über das VeriFleet-Postfach gehen (kein eigenes und kein von der Mutterfirma übernommenes Postfach). Leer = Standardabsender von VeriFleet. |
     | **Splash-Link** | Zusätzlicher Link für eigene Mail-Texte (Platzhalter `{{splashLink}}`); die mitgelieferten Mails verwenden ihn nicht. |
     | **E-Mail Adaptionen** | Aussehen der Aufforderungs-Mail: „Standard“ oder eine Sondervariante für bestimmte Kundenaktionen (Testdrive). |
+    | **Fassung der Hilfe** | Welche Fassung dieser Hilfe die Konten der Firma und ihrer Tochterfirmen sehen (VeriFleet, Fleet-Hub oder Bamaka). Tochterfirmen mit eigenen Angaben in den Mails haben eine eigene Auswahl. Ändern erfordert das Recht `AlterCorporateIdentity`. |
 
 - **Eigenes CSS für die Oberfläche:** Experten-CSS, wird zuletzt angewendet und überschreibt die
   Einstellungen im [Erscheinungsbild](company-edit-appearance.md). Nur für Profis.

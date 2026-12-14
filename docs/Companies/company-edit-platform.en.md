@@ -74,7 +74,7 @@ possible.
 The area is collapsed.
 
 - **Email technical settings:** driver software URL, admin software URL, sender address for the VeriFleet mailbox,
-  splash link and e-mail adaptations. Editable when **"Set own details"** is chosen under
+  splash link, e-mail adaptations and help edition. Editable when **"Set own details"** is chosen under
   [Communication › Details in the emails](company-edit-communication.md); otherwise the parent company's values apply.
 
     | Field | What it does |
@@ -84,6 +84,7 @@ The area is collapsed.
     | **Sender address for the VeriFleet mailbox (optional)** | Applies only when mails go through the VeriFleet mailbox (neither an own nor an inherited mailbox). Empty = VeriFleet's default sender. |
     | **Splash-Link** | Additional link for your own mail texts (placeholder `{{splashLink}}`); the built-in mails do not use it. |
     | **E-mail adaptations** | Look of the request mail: "Standard" or a special variant for certain customer campaigns (test drive). |
+    | **Help edition** | Which edition of this help the accounts of the company and its subsidiaries see (VeriFleet, Fleet-Hub or Bamaka). Subsidiaries with their own details in the emails have their own choice. Changing it requires the `AlterCorporateIdentity` permission. |
 
 - **Custom CSS for the interface:** expert CSS, applied last and overriding the settings in the
   [appearance](company-edit-appearance.md). For professionals only.

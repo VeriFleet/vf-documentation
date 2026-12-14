@@ -3,6 +3,12 @@
 > Liegt bewusst im Repo-Root (nicht unter `docs/`), da `docs/` das MkDocs-Quellverzeichnis
 > der veröffentlichten Kunden-Dokumentation ist. Neueste Einträge oben.
 
+### 2026-12-14 · docs — Firma bearbeiten › Plattform: Feld „Fassung der Hilfe“ (de + en)
+
+- **Branch:** `docs/258-help-edition`. Gehört zu VeriFleet/verifleet#258 (Auswahl der Doku-Variante im Firmen-Editor).
+- **Text:** `company-edit-platform`, Abschnitt „Technische Einstellungen“: neues Feld in der Aufzählung und als Tabellenzeile.
+- **Bilder:** keine neuen; der Abschnitt hat kein eigenes Bild.
+
 ### 2026-12-01 · docs — Firma bearbeiten: Prüfkriterien statt Score-Schwellen (de + en)
 
 - **Branch:** `docs/5-pruefkriterien`. Schließt #5 (Teil 1: PR #7, Nachkontrolle).
