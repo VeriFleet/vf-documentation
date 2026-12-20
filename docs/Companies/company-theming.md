@@ -7,7 +7,7 @@ Corporate Identity anpassen. Die Einstellungen verteilen sich auf drei Reiter vo
 |---|---|
 | Logo und Farben der Oberfläche und der Mails | [Erscheinungsbild](company-edit-appearance.md) |
 | Produktname, Support-Adresse, Impressum, Datenschutz in den Mails; Mail-Texte | [Kommunikation](company-edit-communication.md) |
-| Adressen der Software, Mail-Variante, eigenes CSS | [Plattform › Technische Einstellungen](company-edit-platform.md) |
+| Adressen der Software, Mail-Variante, Fassung der Hilfe, eigenes CSS | [Plattform › Technische Einstellungen](company-edit-platform.md) |
 
 ## Vererbung über die Firmenhierarchie
 
