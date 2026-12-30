@@ -78,8 +78,8 @@ Test-Mail ein gespeichertes Postfach brauchen und Löschen nicht erst auf „Spe
 
 ## Mail-Texte
 
-Ein Katalog **„Alle Mails & Stufen“** aller Mails, die VeriFleet für die Firma verschickt, mit Auslöser, Stufe und
-Status. Je Mail: **Ansehen** (Vorschau mit Beispieldaten, nichts wird versendet) und, je nach Stand, **Bearbeiten** (bei einer eigenen Vorlage), **Überschreiben** (bei einer übernommenen oder mitgelieferten Vorlage) oder **Anlegen** (wenn es keinen Standardtext gibt);
+Ein Katalog **„Alle Mails & Stufen“** aller Mails, die VeriFleet für die Firma verschickt, geordnet nach **Kontrollart**, mit
+Auslöser, Stufe und Status. Je Mail: **Ansehen** (Vorschau mit Beispieldaten, nichts wird versendet) und, je nach Stand, **Bearbeiten** (bei einer eigenen Vorlage), **Überschreiben** (bei einer übernommenen oder mitgelieferten Vorlage) oder **Anlegen** (wenn es keinen Standardtext gibt);
 darunter die **eigenen Vorlagen dieser Firma** mit **„Neue Vorlage anlegen“**.
 
 ![Mail-Texte: Katalog „Alle Mails & Stufen“ mit „Ansehen“ und „Überschreiben“](images/company-edit-communication-catalog.png){ border-effect="line" thumbnail="true" width="500" }
@@ -87,11 +87,27 @@ darunter die **eigenen Vorlagen dieser Firma** mit **„Neue Vorlage anlegen“*
 | Status | Bedeutung |
 |---|---|
 | **Eigene Vorlage** | Diese Firma hat einen eigenen Text. |
-| **Übernommen** | Der Text einer Mutterfirma gilt. |
+| **Übernommen von …** | Der Text der genannten Mutterfirma gilt. |
 | **System-Standard** | Eine mitgelieferte Systemvorlage gilt, solange keine eigene angelegt ist. |
 | **Standard** | Das eingebaute Standard-Layout mit den Angaben dieser Firma gilt. |
 | **Optional** | Es gibt keinen Standardtext; die Mail wird nur mit eigener Vorlage verschickt. |
-| **Vorlage erforderlich** | Es gibt keinen Standardtext; **ohne eigene Vorlage wird diese Mail nicht versendet.** |
+
+### Eine Vorlage gilt für genau eine Kontrollart
+
+| Kontrollart | Mails |
+|---|---|
+| **Führerscheinkontrolle** | Aufforderung und Erinnerungen, Ablehnung, Rückfrage, Abnahme, „Führerschein läuft bald ab“, „Personalausweis statt Führerschein“ |
+| **FQN-Kontrolle** | Aufforderung und Erinnerungen, Ablehnung, Rückfrage, Abnahme, „FQN läuft bald ab“ |
+| **UVV-Unterweisung** | Aufforderung und Erinnerungen, E-Learning-Zertifikat |
+| **Allgemein** | Zugangsdaten, Verifizierungscode, wöchentlicher Eskalationsreport |
+
+Eine Aufforderung zur Führerscheinkontrolle wird also nie für eine Unterweisung verwendet. Legen Sie für eine Kontrollart
+keine eigene Vorlage an, gilt dort der Standardtext. **„Leistung nicht gebucht“** neben der Überschrift bedeutet, dass die
+Firma diese Kontrollart derzeit nicht nutzt; Vorlagen können Sie trotzdem vorbereiten.
+
+Beim Bearbeiten steht oben **„Gilt für: …“** mit Kontrollart, Mail, Stufe und Sprache. Nennt der Text nur eine andere
+Kontrollart, erscheint ein Hinweis; speichern können Sie trotzdem. Der Platzhalter `{{checkType}}` setzt in Aufforderungen den
+Namen der Kontrolle ein, bei Unterweisungen auch den Kurs.
 
 Eine angepasste Vorlage gilt auch für die Tochterfirmen, solange diese keine eigene haben. Die Tage der Stufen richten
 sich nach dem [Abstand der Erinnerungen](company-edit-drivers.md). Der Abschnitt **wirkt sofort**.

@@ -119,6 +119,9 @@ Diese Felder gelten nur für „Ablehnen“. „Annehmen“ verschickt keine Mai
     - **Ablehnung**: Die Kontrolle ist abgelehnt.
     - **Rückfrage**: Sie brauchen vom Fahrer etwas, zum Beispiel ein neues Foto.
 
+    Zur Auswahl stehen nur Vorlagen der geprüften Kontrollart (Führerschein oder FQN). Hat die Firma keine eigene,
+    erscheint der „VeriFleet-Standard“.
+
     Die Vorlagen pflegen Sie unter „Firma bearbeiten“ im Reiter
     [Kommunikation, Abschnitt „Mail-Texte“](../Companies/company-edit-communication.md#mail-texte).
 2. **Nachricht an den Fahrer** (optional): Wird in die Mail eingefügt. Der Fahrer liest diesen Text, formulieren

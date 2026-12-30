@@ -5,6 +5,12 @@
 
 2026-12-05 · docs · `feat/223-course-ticks` · Kurs- und FSK-Haken je Fahrer, 12 Monate Laufzeit, UVV-Kurse je Firma (VeriFleet/verifleet#223 E4; de + en).
 
+### 2026-12-30 · docs — Mail-Vorlagen gelten je Kontrollart (de + en)
+
+- **Branch:** `docs/351-mail-template-category`. Zu VeriFleet/verifleet#351: `company-edit-communication` (Katalog nach
+  Kontrollart, „Gilt für“, Hinweis bei unpassendem Text, Status „Übernommen von …“) und `FollowUpCheck` (nur Vorlagen der
+  geprüften Kontrollart, VeriFleet-Standard). Das Bild `company-edit-communication-catalog` zeigt noch die alte Übersicht.
+
 ### 2026-12-01 · docs — Firma bearbeiten: Prüfkriterien statt Score-Schwellen (de + en)
 
 - **Branch:** `docs/5-pruefkriterien`. Schließt #5 (Teil 1: PR #7, Nachkontrolle).

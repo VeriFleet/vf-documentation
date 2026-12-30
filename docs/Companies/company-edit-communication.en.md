@@ -77,7 +77,7 @@ mail need a stored mailbox and deleting should not wait for "Save".
 
 ## Mail texts
 
-A catalogue **"All mails & stages"** of all mails VeriFleet sends for the company, with trigger, stage and status. Per mail:
+A catalogue **"All mails & stages"** of all mails VeriFleet sends for the company, grouped by **type of check**, with trigger, stage and status. Per mail:
 **View** (preview with sample data, nothing is sent) and, depending on the state, **Edit** (for an own template), **Override** (for an inherited or built-in template) or **Create** (when there is no default text); below it **this company's own
 templates** with **"Create new template"**.
 
@@ -86,11 +86,27 @@ templates** with **"Create new template"**.
 | Status | Meaning |
 |---|---|
 | **Custom template** | This company has its own text. |
-| **Inherited** | A parent company's text applies. |
+| **Inherited from …** | The text of the named parent company applies. |
 | **System default** | A built-in system template applies until you create your own. |
 | **Default** | The built-in standard layout with this company's details applies. |
 | **Optional** | There is no default text; the mail is only sent with an own template. |
-| **Template required** | There is no default text; **without an own template this mail is not sent.** |
+
+### A template applies to exactly one type of check
+
+| Type of check | Mails |
+|---|---|
+| **Driving licence check** | Request and reminders, rejection, query, approval, "driving licence expires soon", "ID card instead of driving license" |
+| **Driver qualification check (FQN)** | Request and reminders, rejection, query, approval, "Qualification card expiring" |
+| **Driver safety training (UVV)** | Request and reminders, e-learning certificate |
+| **General** | Login credentials, verification code, weekly escalation report |
+
+A request for the driving licence check is therefore never used for a training. If you do not create an own template for a type
+of check, the default text applies there. **"Service not booked"** next to the heading means that the company does not currently
+use this type of check; you can still prepare templates.
+
+When editing, **"Applies to: …"** at the top states the type of check, mail, stage and language. If the text only mentions
+another type of check, a notice appears; you can still save. In requests, the placeholder `{{checkType}}` inserts the name of the
+check, for trainings including the course.
 
 A customized template also applies to the subsidiaries as long as they have none of their own. The days of the stages follow
 the [reminder interval](company-edit-drivers.md). The section **takes effect immediately**.
