@@ -114,6 +114,9 @@ These fields only apply to "Reject". "Approve" sends no mail.
     - **Reject**: the check is rejected.
     - **Query**: you need something from the driver, for example a new photo.
 
+    Only templates for the reviewed type of check (driving licence or FQN) are offered. If the company has none of its
+    own, the "VeriFleet default" appears.
+
     Templates are managed under "Edit company" in the
     [Communication tab, section "Mail texts"](../Companies/company-edit-communication.md#mail-texts).
 2. **Message to the driver** (optional): inserted into the mail. The driver reads this text, so keep it factual
