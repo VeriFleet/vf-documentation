@@ -3,6 +3,14 @@
 > Liegt bewusst im Repo-Root (nicht unter `docs/`), da `docs/` das MkDocs-Quellverzeichnis
 > der veröffentlichten Kunden-Dokumentation ist. Neueste Einträge oben.
 
+2026-12-05 · docs · `feat/223-course-ticks` · Kurs- und FSK-Haken je Fahrer, 12 Monate Laufzeit, UVV-Kurse je Firma (VeriFleet/verifleet#223 E4; de + en).
+
+### 2026-12-30 · docs — Mail-Vorlagen gelten je Kontrollart (de + en)
+
+- **Branch:** `docs/351-mail-template-category`. Zu VeriFleet/verifleet#351: `company-edit-communication` (Katalog nach
+  Kontrollart, „Gilt für“, Hinweis bei unpassendem Text, Status „Übernommen von …“) und `FollowUpCheck` (nur Vorlagen der
+  geprüften Kontrollart, VeriFleet-Standard). Das Bild `company-edit-communication-catalog` zeigt noch die alte Übersicht.
+
 ### 2026-12-01 · docs — Firma bearbeiten: Prüfkriterien statt Score-Schwellen (de + en)
 
 - **Branch:** `docs/5-pruefkriterien`. Schließt #5 (Teil 1: PR #7, Nachkontrolle).
@@ -15,6 +23,16 @@
 - **Bilder:** `company-edit-platform` neu, `company-edit-criteria` neu (je `*.en.png`), lokal mit „TEST GmbH“ und dem Konto
   „Test Admin“.
 - **Werkzeuge:** `tools/screenshots/shoot-company-platform.mjs` neu, Ablauf in `tools/README.md` (Abschnitt 6).
+
+### 2026-12-02 · security — Alte Deploy-Secrets geprüft: im Repo nichts zu löschen (#6)
+
+- Freigabe Jörg (Slack #verifleet, 09:16). Repo und Environment `github-pages` haben 0 Secrets und 0 Variablen, `DOCS_DEPLOY_*`
+  und `ENABLE_DOCS_DEPLOY` existieren dort nicht (der alte Deploy-Job lief nie, zuletzt `skipped` am 30.09.). Org-Ebene ohne Org-Admin nicht einsehbar.
+
+### 2026-12-01 · deploy — Prod-Hilfe auf `0610cdf` über server-access (#6)
+
+- Anfrage `vf-prod-docs-2026-12-01` mit Jörgs Knopf, ausgeführt 21:30 Berlin mit `deploy/prod-deploy-docs.sh`: `docs` von `d03cdc5` auf
+  `0610cdf`, `/_health` ok, nur der `docs`-Container neu gestartet. Rollback: dasselbe Skript mit `DOCS_SHA=d03cdc5c34074b8531bb48bbd6af0022d93c6ed8`.
 
 ### 2026-12-01 · infra — Hilfe-Deploy nur noch über `server-access` mit Freigabe-Knopf (#6)
 

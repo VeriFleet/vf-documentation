@@ -11,7 +11,10 @@ The table shows all registered users with the relevant information:
 
 | Column | Description |
 |--------|-------------|
-| **DLC**, **APR**, **DQC** | Status of the driving-licence check, the APR instruction and the DQC check (✓ done / ⏱ pending / ❗ verification); the columns are shown when the service is booked |
+| ☐ | Selection for bulk changes, see below |
+| **DLC** | Tick "licence check booked" and status of the driving-licence check |
+| **Basic instruction**, **Special truck course**, **Load securing** | Per APR course the booking tick and the status of the instruction (✓ done / ⏱ pending / ❗ verification). Truck and load securing are only shown if enabled for the company. |
+| **DQC** | Status of the DQC check |
 | **Last name / first name** | Name of the user |
 | **E-mail** | Contact address |
 | **Licence number** | Number of the stored driving licence |
@@ -19,6 +22,12 @@ The table shows all registered users with the relevant information:
 | **Last DLC check**, **Last APR training**, **Last DQC check** | Date of the last successfully performed check or instruction |
 
 ## Functions at a glance
+
+### Booking courses and the licence check
+
+Clicking a tick books the course or removes it, after a confirmation. An APR course runs for 12 months from the month it was booked, is charged and renews until it is removed in the last month of the term. Until then the tick is greyed out; its tooltip shows "booked until …, can be removed from …". The first request follows within an hour.
+
+For many drivers at once: select the drivers on the left, choose the course (or the licence check) above the table and click **Set tick** or **Remove tick**. Locked bookings and courses not enabled stay unchanged; the message afterwards tells how many were changed and how many were not.
 
 ### Adding a user
 
